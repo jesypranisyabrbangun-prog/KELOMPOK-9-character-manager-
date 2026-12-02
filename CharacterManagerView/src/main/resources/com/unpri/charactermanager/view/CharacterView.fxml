@@ -32,8 +32,10 @@
                         <Label text="CHARACTER MANAGER"
                                style="-fx-font-size: 23px; -fx-font-weight: bold; -fx-text-fill: white;"/>
                         <Label text="Kelola karakter permainanmu"
-                               style="-fx-font-size: 12px; -fx-text-fill: #BFDBFE;"/>
-                    </children>
+                               style="-fx-font-size: 12px;  -fx-text-fill: #BFDBFE;"/>
+                   <Label text="VERSION 0.7"
+                    style="-fx-font-size: 10px; -fx-font-weight: bold; -fx-text-fill: #93C5FD;"/> 
+                </children>
                 </VBox>
 
                 <VBox alignment="CENTER_RIGHT"
