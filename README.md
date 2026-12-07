@@ -273,7 +273,9 @@ Tanggung jawab pengerjaan meliputi:
 
 Analisis individu disusun sebagai bagian dari tugas AP22. Pembahasan meliputi proses pengembangan Character Manager v0.7, penerapan pola MVC, penggunaan JavaFX dan FXML, pengelolaan Model, serta pengalaman dalam menggunakan Git dan GitHub.
 
-Tautan Google Docs: **Tambahkan tautan dokumen analisis individu di sini.**
+Tautan Google Docs: **https://docs.google.com/document/d/1N7rkQWrFmwtkK8gWbp2Pp-gYZdf6c-bRA5p-fR2PNyU/edit?usp=sharing**
+                  **https://docs.google.com/document/d/162Zq7YQOradwYDQGrkxziSq7WDutkLjUmp79We3APrQ/edit?usp=sharing**
+                  **https://docs.google.com/document/d/1xTNVox_WdB-96RXFTjcLDZhWW2QMfeyA10iy1dPRDLg/edit?usp=sharing**
 
 ---
 
