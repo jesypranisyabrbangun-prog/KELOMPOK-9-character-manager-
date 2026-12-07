@@ -145,6 +145,23 @@ File FXML disimpan pada:
 | `countLabel` | Menampilkan jumlah karakter |
 | `statusLabel` | Menampilkan status aplikasi |
 
+
+## full reqest yang sudah di-marge
+
+1. PR Model Manager
+   [PR #1 - Implement character model and manager](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-/pull/1)
+   [PR #2 - add model skeleton documentation](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-/pull/5)
+
+2. PR View Manager
+   [PR #1 - add JavaFX character view](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-/pull/2)
+   [PR #2 - add view skeleton documentation](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-/pull/6)
+
+3. PR Controller manager
+   [PR #1 - integrate JavaFX controllerFeature/controller](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-/pull/3)
+   [PR #2 - add controller skeleton documentation](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-/pull/7)
+
+4. PR 
+
 ## Screenshot Aplikasi
 
 Screenshot berikut merupakan dokumentasi tampilan aplikasi.
