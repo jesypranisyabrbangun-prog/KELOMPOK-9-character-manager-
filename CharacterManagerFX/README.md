@@ -1,123 +1,142 @@
-# Character Manager FX v0.7 — Kelompok 9
+# Character Manager Sprint #7 — Tim MVC
 
-Migrasi Character Manager dari Swing (v0.6) ke JavaFX + FXML (v0.7).
+Aplikasi **Character Manager** merupakan proyek tugas kelompok mata kuliah Java Visual (SIH-6406), Program Studi Sistem Informasi, Universitas Prima Indonesia.
 
-Mata Kuliah Java Visual (SIH-6406) · Universitas Prima Indonesia  
-Program Studi Sistem Informasi.
+Proyek ini merupakan pengembangan dari Character Manager versi Swing (v0.6) menjadi aplikasi desktop berbasis JavaFX (v0.7) dengan menerapkan pola arsitektur **Model–View–Controller (MVC)**.
 
-## 1. Anggota dan Peran
+## Identitas Kelompok
 
-| Nama | NIM | Peran | Username GitHub | Branch |
-|---|---|---|---|---|
-| Jesy Pranisya Br Bangun | 253303621230 | Ketua Kelompok dan Model Manager | jesypranisyabrbangun-prog | feature/model |
-| Den Gegana | 253303621242 | View Manager dan Controller Manager | [username GitHub Den Gegana] | feature/view dan feature/controller |
+| Keterangan | Informasi |
+|---|---|
+| Kelompok | 9 |
+| Ketua Kelompok | Jesy Pranisya Br Bangun |
+| NIM | 253303621230 |
+| Anggota | Den Gegana |
+| NIM | 253303621242 |
+| Mata Kuliah | Java Visual (SIH-6406) |
+| Program Studi | Sistem Informasi |
+| Universitas | Universitas Prima Indonesia |
 
-## 2. Teknologi
+## Teknologi yang Digunakan
 
 - Java 17
 - JavaFX 21
 - Maven
+- FXML
 - Scene Builder
 - Visual Studio Code
 - Git dan GitHub
 
-## 3. Cara Menjalankan
-
-```bash
-git clone https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-.git
-cd KELOMPOK-9-character-manager-/CharacterManagerFX
-mvn javafx:run
-```
-
-## 4. Struktur Project
+## Struktur Proyek
 
 ```text
 CharacterManagerFX/
-├── pom.xml
 ├── README.md
 ├── CONTRACT.md
+├── pom.xml
+├── docs/
+│   ├── MODEL-SKELETON.md
+│   ├── MODEL-VALIDATION.md
+│   ├── MODEL-TEST.md
+│   ├── VIEW-SKELETON.md
+│   ├── CONTROLLER-SKELETON.md
+│   ├── MVC-SKELETON.md
+│   ├── MANAGER-FEATURES.md
+│   ├── tampilan utama.png
+│   ├── periksa jumlah - Copy.png
+│   ├── RATA RATA LEVEL.png
+│   ├── tombol riset.png
+│   └── validasi nama.png
 └── src/
-    ├── main/
-    │   ├── java/
-    │   │   └── com/unpri/charactermanager/
-    │   │       ├── CharacterManagerApp.java
-    │   │       ├── model/
-    │   │       │   ├── Character.java
-    │   │       │   ├── CharacterType.java
-    │   │       │   └── CharacterManager.java
-    │   │       └── view/
-    │   │           └── CharacterController.java
-    │   └── resources/
-    │       └── com/unpri/charactermanager/view/
-    │           └── CharacterView.fxml
+    └── main/
+        ├── java/
+        │   └── com/unpri/charactermanager/
+        │       ├── CharacterManagerApp.java
+        │       ├── model/
+        │       │   ├── Character.java
+        │       │   ├── CharacterType.java
+        │       │   └── CharacterManager.java
+        │       └── controller/
+        │           └── CharacterController.java
+        └── resources/
+            └── com/unpri/charactermanager/
+                └── view/
+                    └── CharacterView.fxml
 ```
 
-## 5. Alur MVC (Tombol Simpan)
+## Fitur Aplikasi
 
-1. View menerima input pengguna melalui tombol Simpan.
-2. Controller menjalankan `handleSave()`.
-3. Controller meneruskan data karakter ke Model.
-4. Model melakukan validasi dan menyimpan karakter.
-5. Controller menjalankan `refreshList()`.
-6. View menampilkan kartu karakter dan memperbarui bar status.
+- Menambahkan karakter baru.
+- Memilih tipe karakter.
+- Menentukan level karakter.
+- Melakukan validasi nama dan level.
+- Mencegah nama karakter yang sama.
+- Menampilkan daftar karakter.
+- Menampilkan jumlah karakter.
+- Menampilkan rata-rata level karakter.
+- Mereset formulir input.
 
-## 6. Screenshot Aplikasi
+## Cara Menjalankan Aplikasi
 
-Screenshot akan ditambahkan setelah aplikasi JavaFX selesai dibuat dan diuji.
+Pastikan Java 17 dan Maven sudah terpasang.
 
-- Aplikasi kosong: `docs/01-kosong.png`
-- Aplikasi berisi data: `docs/02-data.png`
-- Pesan error validasi: `docs/03-error.png`
-- Tampilan Scene Builder: `docs/04-scene-builder.png`
-
-## 7. Bukti Model Bersih
-
-Perintah pemeriksaan:
+Buka terminal pada folder `CharacterManagerFX`, kemudian jalankan:
 
 ```bash
-grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
+mvn clean javafx:run
 ```
 
-Hasil pemeriksaan akan dicantumkan setelah implementasi Model selesai.
+## Arsitektur MVC
 
-## 8. Tabel Pengujian
+| Bagian | Tanggung Jawab |
+|---|---|
+| Model | Mengelola data karakter, tipe karakter, dan validasi |
+| View | Menampilkan antarmuka aplikasi menggunakan JavaFX dan FXML |
+| Controller | Menghubungkan interaksi pengguna dengan Model dan View |
 
-| No. | Input | Hasil Diharapkan | Hasil Nyata | Lapisan yang Menangkap |
-|---|---|---|---|---|
-| 1 | Nama kosong | Pesan nama wajib diisi | Belum diuji | Controller / Model |
-| 2 | Level 0 | Pesan level tidak valid | Belum diuji | Model |
-| 3 | Level 100 | Pesan level tidak valid | Belum diuji | Model |
-| 4 | Type null | Karakter ditolak | Belum diuji | Model |
-| 5 | Nama duplikat | Karakter tidak ditambahkan | Belum diuji | Model |
-| 6 | Nama valid | Karakter berhasil ditambahkan | Belum diuji | Model |
-| 7 | Level 1 | Karakter berhasil ditambahkan | Belum diuji | Model |
-| 8 | Level 99 | Karakter berhasil ditambahkan | Belum diuji | Model |
-| 9 | Tombol Reset | Input dikosongkan | Belum diuji | Controller |
-| 10 | Daftar karakter kosong | Jumlah 0 dan rata-rata 0 | Belum diuji | Model / View |
+## Dokumentasi Pengerjaan
 
-## 9. Kolaborasi Git
+Dokumentasi lengkap setiap bagian pengerjaan kelompok tersedia melalui Google Docs:
 
-- Repository: [KELOMPOK-9-character-manager-](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-)
-- Branch utama: `main`
-- Branch Model: `feature/model`
-- Branch View: `feature/view`
-- Branch Controller: `feature/controller`
-- Merge strategy: Akan ditentukan bersama anggota kelompok.
+1. [Dokumentasi Model](https://docs.google.com/document/d/1N7rkQWrFmwtkK8gWbp2Pp-gYZdf6c-bRA5p-fR2PNyU/edit?usp=sharing)
+2. [Dokumentasi View](https://docs.google.com/document/d/1xTNVox_WdB-96RXFTjcLDZhWW2QMfeyA10iy1dPRDLg/edit?usp=sharing)
+3. [Dokumentasi Controller](https://docs.google.com/document/d/162Zq7YQOradwYDQGrkxziSq7WDutkLjUmp79We3APrQ/edit?usp=sharing)
 
-Pull Request yang sudah merged:
-- [PR Model — akan ditambahkan]
-- [PR View — akan ditambahkan]
-- [PR Controller — akan ditambahkan]
+## Screenshots Aplikasi dan Pengujian
 
-## 10. Pembagian Kerja
+### 1. Tampilan Utama Character Manager
 
-Kelompok 9 terdiri dari dua orang anggota. Pembagian tugas dilakukan dengan sistem rangkap peran agar seluruh bagian pengembangan aplikasi dapat diselesaikan.
+![Tampilan Utama](docs/tampilan%20utama.png)
 
-| No. | Nama Anggota | NIM | Peran | Tanggung Jawab |
-|---|---|---|---|---|
-| 1 | Jesy Pranisya Br Bangun | 253303621230 | Ketua Kelompok dan Model Manager | Mengelola repository, mengatur koordinasi, mengembangkan Model, menguji aturan bisnis, dan membantu integrasi proyek. |
-| 2 | Den Gegana | 253303621242 | View Manager dan Controller Manager | Mengembangkan tampilan FXML, mengatur Scene Builder, membuat Controller, dan menghubungkan View dengan Model. |
+### 2. Pengujian Jumlah Karakter
 
-## 11. Analisis Individu (Google Docs — Bagian E)
+![Periksa Jumlah](docs/periksa%20jumlah%20-%20Copy.png)
 
-- Jesy Pranisya Br Bangun — [Link
+### 3. Pengujian Average Level
+
+![Rata-rata Level](docs/RATA%20RATA%20LEVEL.png)
+
+### 4. Pengujian Tombol Reset
+
+![Tombol Reset](docs/tombol%20riset.png)
+
+### 5. Pengujian Validasi Nama
+
+![Validasi Nama](docs/validasi%20nama.png)
+
+## Aturan Kolaborasi Git
+
+- Pengembangan dilakukan melalui branch sesuai tanggung jawab.
+- Perubahan diajukan melalui Pull Request.
+- Perubahan diperiksa sebelum digabungkan ke branch `main`.
+- Dokumentasi utama README.md dan CONTRACT.md disimpan dalam proyek.
+
+## Repository
+
+GitHub: [KELOMPOK-9-character-manager-](https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-)
+
+---
+
+**Kelompok 9 — Character Manager Sprint #7**
+
+Universitas Prima Indonesia
