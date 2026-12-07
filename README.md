@@ -66,7 +66,7 @@ Proyek menggunakan pola arsitektur **Model–View–Controller (MVC)** untuk mem
 ```text
 KELOMPOK-9-character-manager/
 │
-├── CharacterManagerFX/
+├── CharacterManagerController/
 │   ├── src/
 │   │   └── main/
 │   │       ├── java/
@@ -107,7 +107,7 @@ git clone https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-mana
 2. Masuk ke folder aplikasi:
 
 ```bash
-cd KELOMPOK-9-character-manager-/CharacterManagerFX
+cd KELOMPOK-9-character-manager-/CharacterManagerController
 ```
 
 3. Jalankan aplikasi:
@@ -120,23 +120,23 @@ mvn clean javafx:run
 
 ### 1. Tampilan Utama
 
-![Tampilan Utama](./CharacterManagerFX/docs/tampilan%20utama.png)
+![Tampilan Utama](./CharacterManagerController/docs/tampilan%20utama.png)
 
 ### 2. Pengujian Jumlah Karakter
 
-![Pengujian Jumlah Karakter](./CharacterManagerFX/docs/periksa%20jumlah%20-%20Copy.png)
+![Pengujian Jumlah Karakter](./CharacterManagerController/docs/periksa%20jumlah%20-%20Copy.png)
 
 ### 3. Pengujian Rata-rata Level
 
-![Pengujian Rata-rata Level](./CharacterManagerFX/docs/RATA%20RATA%20LEVEL.png)
+![Pengujian Rata-rata Level](./CharacterManagerController/docs/RATA%20RATA%20LEVEL.png)
 
 ### 4. Pengujian Tombol Reset
 
-![Pengujian Tombol Reset](./CharacterManagerFX/docs/tombol%20riset.png)
+![Pengujian Tombol Reset](./CharacterManagerController/docs/tombol%20riset.png)
 
 ### 5. Pengujian Validasi Nama
 
-![Pengujian Validasi Nama](./CharacterManagerFX/docs/validasi%20nama.png)
+![Pengujian Validasi Nama](./CharacterManagerController/docs/validasi%20nama.png)
 
 ## 🔗 Repository
 
@@ -150,4 +150,5 @@ https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-
   <br>
   Universitas Prima Indonesia
 </p>
+
 
