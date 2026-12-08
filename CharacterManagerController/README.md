@@ -61,33 +61,31 @@ Proyek menggunakan pola arsitektur **Model–View–Controller (MVC)** untuk mem
 | View | Menampilkan antarmuka menggunakan JavaFX dan FXML |
 | Controller | Menghubungkan View dengan Model serta menangani interaksi pengguna |
 
-### Struktur Folder Utama
+### Struktur Folder Proyek
 
 ```text
-KELOMPOK-9-character-manager/
-│
-├── CharacterManagerController/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/
-│   │       │   └── com/unpri/charactermanager/
-│   │       │       ├── controller/
-│   │       │       ├── model/
-│   │       │       └── CharacterManagerApp.java
-│   │       │
-│   │       └── resources/
-│   │           └── com/unpri/charactermanager/
-│   │               └── view/
-│   │                   └── CharacterView.fxml
-│   │
-│   ├── docs/
-│   │   └── Screenshots
-│   │
-│   └── pom.xml
-│
-└── README.md
+CharacterManagerController/
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/unpri/charactermanager/
+│       │       ├── controller/
+│       │       ├── model/
+│       │       └── CharacterManagerApp.java
+│       └── resources/
+│           └── com/unpri/charactermanager/
+│               └── view/
+│                   └── CharacterView.fxml
+├── docs/
+│   ├── tampilan utama.png
+│   ├── periksa jumlah - Copy.png
+│   ├── RATA RATA LEVEL.png
+│   ├── tombol riset.png
+│   └── validasi nama.png
+├── pom.xml
+├── README.md
+└── CONTRACT.md
 ```
-
 ## 🚀 Cara Menjalankan Aplikasi
 
 ### Persyaratan
@@ -120,23 +118,23 @@ mvn clean javafx:run
 
 ### 1. Tampilan Utama
 
-![Tampilan Utama](./CharacterManagerController/docs/tampilan%20utama.png)
+![Tampilan Utama](./docs/tampilan%20utama.png)
 
 ### 2. Pengujian Jumlah Karakter
 
-![Pengujian Jumlah Karakter](./CharacterManagerController/docs/periksa%20jumlah%20-%20Copy.png)
+![Pengujian Jumlah Karakter](./docs/periksa%20jumlah%20-%20Copy.png)
 
 ### 3. Pengujian Rata-rata Level
 
-![Pengujian Rata-rata Level](./CharacterManagerController/docs/RATA%20RATA%20LEVEL.png)
+![Pengujian Rata-rata Level](./docs/RATA%20RATA%20LEVEL.png)
 
 ### 4. Pengujian Tombol Reset
 
-![Pengujian Tombol Reset](./CharacterManagerController/docs/tombol%20riset.png)
+![Pengujian Tombol Reset](./docs/tombol%20riset.png)
 
 ### 5. Pengujian Validasi Nama
 
-![Pengujian Validasi Nama](./CharacterManagerController/docs/validasi%20nama.png)
+![Pengujian Validasi Nama](./docs/validasi%20nama.png)
 
 ## 🔗 Repository
 
@@ -150,5 +148,9 @@ https://github.com/jesypranisyabrbangun-prog/KELOMPOK-9-character-manager-
   <br>
   Universitas Prima Indonesia
 </p>
+
+
+
+
 
 
